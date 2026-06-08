@@ -1,0 +1,27 @@
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.aurashair">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="Aura's Hair"
+        android:theme="@style/Theme.AppCompat.DayNight">
+
+        <activity android:name=".Tela5"/>
+        <activity android:name=".Tela4"/>
+        <activity android:name=".Tela3"/>
+        <activity android:name=".Tela2"/>
+        <activity android:name=".Tela1"/>
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>

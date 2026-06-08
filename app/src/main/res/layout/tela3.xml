@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/patrickaura"
+        android:scaleType="centerCrop"
+        android:alpha="0.30" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESCOLHA O HORÁRIO"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <ListView
+            android:id="@+id/listaHorarios"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="#D4AF37"
+            android:dividerHeight="2dp"
+            android:background="#991E1E1E" />
+
+    </LinearLayout>
+
+</FrameLayout>
